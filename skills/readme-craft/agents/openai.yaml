@@ -1,0 +1,4 @@
+interface:
+  display_name: "README Craft"
+  short_description: "Polish factual multilingual GitHub READMEs"
+  default_prompt: "Use $readme-craft to audit and redesign this repository README with verified facts and visual QA."

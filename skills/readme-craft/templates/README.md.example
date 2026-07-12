@@ -1,0 +1,184 @@
+<div align="center">
+
+# {{EMOJI}} {{Project Name}}
+
+### *{{One-line factual tagline}}*
+
+[![License](https://img.shields.io/badge/License-{{license}}-EAB308.svg)]({{license-path}})
+[![Technology](https://img.shields.io/badge/{{technology-label}}-{{technology-value}}-2563EB)]({{technology-link}})
+[![Version](https://img.shields.io/badge/{{version-label}}-{{version-value}}-7C3AED)]({{version-link}})
+[![Type](https://img.shields.io/badge/{{type-label}}-{{type-value}}-0D9488)]({{type-link}})
+[![Stars](https://img.shields.io/github/stars/{{owner}}/{{repo}}?style=social)](https://github.com/{{owner}}/{{repo}})
+
+[![Platform](https://img.shields.io/badge/{{platform-label}}-{{platform-value}}-F97316)](#-install)
+[![Capability](https://img.shields.io/badge/{{capability-label}}-{{capability-value}}-16A34A)](#-highlights)
+[![Processing](https://img.shields.io/badge/{{processing-label}}-{{processing-value}}-0891B2)](#-safety-and-boundaries)
+[![Boundary](https://img.shields.io/badge/{{boundary-label}}-{{boundary-value}}-EF4444)](#-safety-and-boundaries)
+
+<br>
+
+<table>
+<tr><td align="left">
+
+{{PAIN_EMOJI_1}} &nbsp;{{Concrete pain point one}}<br>
+{{PAIN_EMOJI_2}} &nbsp;{{Concrete pain point two}}<br>
+{{PAIN_EMOJI_3}} &nbsp;{{Concrete pain point three}}
+
+</td></tr>
+</table>
+
+### ✨ {{One-sentence value statement}}
+
+**{{Input}} → {{Core mechanism}} → {{Result}}**
+
+<br>
+
+[✨ Highlights](#-highlights) · [⚡ Install](#-install) · [🚀 Usage](#-usage) · [🎬 Demo](#-demo) · [🧭 Workflow](#-workflow) · [🛡 Safety](#-safety-and-boundaries) · [📂 Structure](#-project-structure) · [📌 Notes](#-notes)
+
+[**English**](README.md) · [**简体中文**](docs/lang/README_ZH.md) · [**Español**](docs/lang/README_ES.md) · [**Deutsch**](docs/lang/README_DE.md) · [**日本語**](docs/lang/README_JA.md) · [**Русский**](docs/lang/README_RU.md) · [**Português**](docs/lang/README_PT.md) · [**한국어**](docs/lang/README_KO.md)
+
+</div>
+
+---
+
+## ✨ Highlights
+
+{{One short paragraph stating what the project does and who it serves.}}
+
+| Capability | What it does | Why it matters |
+|---|---|---|
+| **{{Capability one}}** | {{Verified behavior}} | {{Observable value}} |
+| **{{Capability two}}** | {{Verified behavior}} | {{Observable value}} |
+| **{{Capability three}}** | {{Verified behavior}} | {{Observable value}} |
+
+---
+
+## ⚡ Install
+
+{{Put the fastest verified installation path first.}}
+
+```bash
+# Clone the repository
+git clone https://github.com/{{owner}}/{{repo}}.git
+cd {{repo}}
+
+# Run the verified installation command
+{{verified-install-command}}
+```
+
+<details>
+<summary><b>🛠️ {{Optional manual or platform-specific path}}</b></summary>
+
+<br>
+
+```bash
+{{verified-alternative-command}}
+```
+
+</details>
+
+---
+
+## 🚀 Usage
+
+{{Explain the smallest successful flow.}}
+
+```text
+{{Minimal realistic input or command}}
+```
+
+| Step | Observable result |
+|---|---|
+| **1** | {{First result}} |
+| **2** | {{Second result}} |
+| **3** | {{Final result}} |
+
+---
+
+## 🎬 Demo
+
+{{Show one compact example and state any limitation that affects interpretation.}}
+
+```text
+{{Example input}}
+```
+
+```text
+{{Abbreviated output}}
+```
+
+---
+
+## 🧭 Workflow
+
+<!-- Delete this section when the project has no meaningful process or data flow. -->
+
+```mermaid
+flowchart LR
+    A([{{Input}}])
+
+    A --> B[{{Track one}}] --> E[{{Check one}}] --> F[{{Outcome one}}] --> L([{{Recorded result}}])
+    A --> C[{{Track two}}] --> G[{{Search}}] --> H[{{Validation}}] --> I[{{Cost or guardrail}}] --> L
+    A --> D[{{Track three}}] --> J[{{Model one}}] --> K[{{Model two}}] --> L
+
+    style A fill:#FEF3C7,stroke:#F59E0B,stroke-width:2px,color:#000,font-size:12px
+    style B fill:#DBEAFE,stroke:#3B82F6,stroke-width:2px,color:#000,font-size:12px
+    style C fill:#DBEAFE,stroke:#3B82F6,stroke-width:2px,color:#000,font-size:12px
+    style D fill:#DBEAFE,stroke:#3B82F6,stroke-width:2px,color:#000,font-size:12px
+    style E fill:#F1F5F9,stroke:#64748B,stroke-width:1px,color:#000,font-size:12px
+    style F fill:#F1F5F9,stroke:#64748B,stroke-width:1px,color:#000,font-size:12px
+    style G fill:#EDE9FE,stroke:#8B5CF6,stroke-width:1px,color:#000,font-size:12px
+    style H fill:#EDE9FE,stroke:#8B5CF6,stroke-width:1px,color:#000,font-size:12px
+    style I fill:#FEF2F2,stroke:#EF4444,stroke-width:1px,color:#000,font-size:12px
+    style J fill:#F1F5F9,stroke:#64748B,stroke-width:1px,color:#000,font-size:12px
+    style K fill:#F1F5F9,stroke:#64748B,stroke-width:1px,color:#000,font-size:12px
+    style L fill:#DCFCE7,stroke:#22C55E,stroke-width:2px,color:#000,font-size:12px
+```
+
+---
+
+## 🛡 Safety and boundaries
+
+| Topic | Current behavior |
+|---|---|
+| **{{Boundary one}}** | {{Verified behavior or limitation}} |
+| **{{Boundary two}}** | {{Verified behavior or limitation}} |
+| **{{Boundary three}}** | {{Verified behavior or limitation}} |
+
+> 📌 {{Concise warning for files, credentials, money, health, privacy, or another high-impact area.}}
+
+---
+
+## 📂 Project structure
+
+```text
+{{repo}}/
+├── README.md
+├── {{entry-point}}
+├── {{source-directory}}/
+└── {{tests-or-assets}}/
+```
+
+{{Explain only the relationships that help a new user or contributor navigate the repository.}}
+
+---
+
+## 📌 Notes
+
+- {{Verified limitation or supported scope}}
+- {{Compatibility note}}
+- {{Maintenance or contribution note}}
+
+Issues and pull requests are welcome.
+
+---
+
+<div align="center">
+
+**{{Closing line tied to the project value.}}**
+
+<br>
+
+{{License or maintainer footer}}
+
+</div>
