@@ -4,7 +4,7 @@
 
 ### *Пусть README доказывает, на что действительно способен репозиторий.*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE) [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-7C3AED?logo=python&logoColor=white)](../../skills/readme-craft/scripts/validate_readme.py) [![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-65A30D)](https://agentskills.io) [![GitHub Markdown](https://img.shields.io/badge/Markdown-GitHub-2563EB?logo=github&logoColor=white)](#-проверка) [![Stars](https://img.shields.io/github/stars/okht/readme-craft?style=social&cacheSeconds=300&v=1)](https://github.com/okht/readme-craft)
+[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE) [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-7C3AED?logo=python&logoColor=white)](../../skills/readme-craft/scripts/validate_readme.py) [![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-65A30D)](https://agentskills.io) [![GitHub Markdown](https://img.shields.io/badge/Markdown-GitHub-2563EB?logo=github&logoColor=white)](#-проверка) [![Stars](https://img.shields.io/github/stars/bycht/readme-craft?style=social&cacheSeconds=300&v=1)](https://github.com/bycht/readme-craft)
 
 [![Codex Skill](https://img.shields.io/badge/Codex-Skill-111111)](../../skills/readme-craft) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-D97757)](../../skills/readme-craft) [![Languages](https://img.shields.io/badge/Languages-8-0EA5E9)](#-многоязычные-readme) [![Privacy Scan](https://img.shields.io/badge/README%20paths-blocked-EF4444)](#-безопасность-и-ограничения)
 
@@ -55,7 +55,7 @@
 
 Передайте своему агенту эту строку:
 
-> Установите Skill `readme-craft` из `https://github.com/okht/readme-craft/tree/main/skills/readme-craft`.
+> Установите Skill `readme-craft` из `https://github.com/bycht/readme-craft/tree/main/skills/readme-craft`.
 
 После установки начните новый ход агента, чтобы обновился индекс Skills.
 
@@ -66,7 +66,7 @@
 
 ```powershell
 # Клонировать публичный репозиторий
-git clone --depth=1 https://github.com/okht/readme-craft "$env:TEMP\readme-craft"
+git clone --depth=1 https://github.com/bycht/readme-craft "$env:TEMP\readme-craft"
 
 # Скопировать только устанавливаемый каталог Skill
 $source = Join-Path $env:TEMP 'readme-craft\skills\readme-craft'
@@ -95,7 +95,7 @@ Copy-Item -LiteralPath $source -Destination $target -Recurse
 
 ```bash
 # Клонировать публичный репозиторий
-git clone --depth=1 https://github.com/okht/readme-craft /tmp/readme-craft
+git clone --depth=1 https://github.com/bycht/readme-craft /tmp/readme-craft
 
 # Скопировать только устанавливаемый каталог Skill
 test ! -e ~/.agents/skills/readme-craft || exit 1
@@ -112,7 +112,7 @@ cp -R /tmp/readme-craft/skills/readme-craft ~/.agents/skills/
 
 ```bash
 # Клонировать и установить Skill для Claude Code
-git clone --depth=1 https://github.com/okht/readme-craft /tmp/readme-craft
+git clone --depth=1 https://github.com/bycht/readme-craft /tmp/readme-craft
 test ! -e ~/.claude/skills/readme-craft || exit 1
 mkdir -p ~/.claude/skills
 cp -R /tmp/readme-craft/skills/readme-craft ~/.claude/skills/
@@ -295,6 +295,6 @@ readme-craft/
 
 <br>
 
-MIT License · Сопровождение: [okht](https://github.com/okht)
+MIT License · Сопровождение: [bycht](https://github.com/bycht)
 
 </div>

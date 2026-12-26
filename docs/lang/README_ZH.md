@@ -4,7 +4,7 @@
 
 ### *让 README 证明仓库真正具备的能力。*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE) [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-7C3AED?logo=python&logoColor=white)](../../skills/readme-craft/scripts/validate_readme.py) [![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-65A30D)](https://agentskills.io) [![GitHub Markdown](https://img.shields.io/badge/Markdown-GitHub-2563EB?logo=github&logoColor=white)](#-验证) [![Stars](https://img.shields.io/github/stars/okht/readme-craft?style=social&cacheSeconds=300&v=1)](https://github.com/okht/readme-craft)
+[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE) [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-7C3AED?logo=python&logoColor=white)](../../skills/readme-craft/scripts/validate_readme.py) [![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-65A30D)](https://agentskills.io) [![GitHub Markdown](https://img.shields.io/badge/Markdown-GitHub-2563EB?logo=github&logoColor=white)](#-验证) [![Stars](https://img.shields.io/github/stars/bycht/readme-craft?style=social&cacheSeconds=300&v=1)](https://github.com/bycht/readme-craft)
 
 [![Codex Skill](https://img.shields.io/badge/Codex-Skill-111111)](../../skills/readme-craft) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-D97757)](../../skills/readme-craft) [![Languages](https://img.shields.io/badge/Languages-8-0EA5E9)](#-多语言-readme) [![Privacy Scan](https://img.shields.io/badge/README%20paths-blocked-EF4444)](#-安全与边界)
 
@@ -55,7 +55,7 @@ Skill 在 `SKILL.md` 中保持精简的核心工作流。只有任务需要时�
 
 将以下内容交给你的 Agent：
 
-> 从 `https://github.com/okht/readme-craft/tree/main/skills/readme-craft` 安装 `readme-craft` Skill。
+> 从 `https://github.com/bycht/readme-craft/tree/main/skills/readme-craft` 安装 `readme-craft` Skill。
 
 安装后开启新的 Agent 对话，使 Skill 索引刷新。
 
@@ -66,7 +66,7 @@ Skill 在 `SKILL.md` 中保持精简的核心工作流。只有任务需要时�
 
 ```powershell
 # 克隆公开仓库
-git clone --depth=1 https://github.com/okht/readme-craft "$env:TEMP\readme-craft"
+git clone --depth=1 https://github.com/bycht/readme-craft "$env:TEMP\readme-craft"
 
 # 仅复制可安装的 Skill 目录
 $source = Join-Path $env:TEMP 'readme-craft\skills\readme-craft'
@@ -95,7 +95,7 @@ Copy-Item -LiteralPath $source -Destination $target -Recurse
 
 ```bash
 # 克隆公开仓库
-git clone --depth=1 https://github.com/okht/readme-craft /tmp/readme-craft
+git clone --depth=1 https://github.com/bycht/readme-craft /tmp/readme-craft
 
 # 仅复制可安装的 Skill 目录
 test ! -e ~/.agents/skills/readme-craft || exit 1
@@ -112,7 +112,7 @@ cp -R /tmp/readme-craft/skills/readme-craft ~/.agents/skills/
 
 ```bash
 # 克隆并为 Claude Code 安装 Skill
-git clone --depth=1 https://github.com/okht/readme-craft /tmp/readme-craft
+git clone --depth=1 https://github.com/bycht/readme-craft /tmp/readme-craft
 test ! -e ~/.claude/skills/readme-craft || exit 1
 mkdir -p ~/.claude/skills
 cp -R /tmp/readme-craft/skills/readme-craft ~/.claude/skills/
@@ -295,6 +295,6 @@ readme-craft/
 
 <br>
 
-MIT License · 维护者：[okht](https://github.com/okht)
+MIT License · 维护者：[bycht](https://github.com/bycht)
 
 </div>

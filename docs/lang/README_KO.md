@@ -4,7 +4,7 @@
 
 ### *README가 저장소에서 실제로 할 수 있는 일을 증명하게 하세요.*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE) [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-7C3AED?logo=python&logoColor=white)](../../skills/readme-craft/scripts/validate_readme.py) [![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-65A30D)](https://agentskills.io) [![GitHub Markdown](https://img.shields.io/badge/Markdown-GitHub-2563EB?logo=github&logoColor=white)](#-검증) [![Stars](https://img.shields.io/github/stars/okht/readme-craft?style=social&cacheSeconds=300&v=1)](https://github.com/okht/readme-craft)
+[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE) [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-7C3AED?logo=python&logoColor=white)](../../skills/readme-craft/scripts/validate_readme.py) [![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-65A30D)](https://agentskills.io) [![GitHub Markdown](https://img.shields.io/badge/Markdown-GitHub-2563EB?logo=github&logoColor=white)](#-검증) [![Stars](https://img.shields.io/github/stars/bycht/readme-craft?style=social&cacheSeconds=300&v=1)](https://github.com/bycht/readme-craft)
 
 [![Codex Skill](https://img.shields.io/badge/Codex-Skill-111111)](../../skills/readme-craft) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-D97757)](../../skills/readme-craft) [![Languages](https://img.shields.io/badge/Languages-8-0EA5E9)](#-다국어-readme) [![Privacy Scan](https://img.shields.io/badge/README%20paths-blocked-EF4444)](#-안전과-범위)
 
@@ -55,7 +55,7 @@ Skill은 짧은 핵심 워크플로를 `SKILL.md`에 유지합니다. 세부 디
 
 Agent에게 다음 문장을 전달하세요:
 
-> `https://github.com/okht/readme-craft/tree/main/skills/readme-craft`에서 `readme-craft` Skill을 설치하세요.
+> `https://github.com/bycht/readme-craft/tree/main/skills/readme-craft`에서 `readme-craft` Skill을 설치하세요.
 
 설치 후 Skill 인덱스가 새로 고쳐지도록 새 Agent 턴을 시작하세요.
 
@@ -66,7 +66,7 @@ Agent에게 다음 문장을 전달하세요:
 
 ```powershell
 # 공개 저장소 복제
-git clone --depth=1 https://github.com/okht/readme-craft "$env:TEMP\readme-craft"
+git clone --depth=1 https://github.com/bycht/readme-craft "$env:TEMP\readme-craft"
 
 # 설치 가능한 Skill 디렉터리만 복사
 $source = Join-Path $env:TEMP 'readme-craft\skills\readme-craft'
@@ -95,7 +95,7 @@ Copy-Item -LiteralPath $source -Destination $target -Recurse
 
 ```bash
 # 공개 저장소 복제
-git clone --depth=1 https://github.com/okht/readme-craft /tmp/readme-craft
+git clone --depth=1 https://github.com/bycht/readme-craft /tmp/readme-craft
 
 # 설치 가능한 Skill 디렉터리만 복사
 test ! -e ~/.agents/skills/readme-craft || exit 1
@@ -112,7 +112,7 @@ cp -R /tmp/readme-craft/skills/readme-craft ~/.agents/skills/
 
 ```bash
 # Claude Code용 Skill 복제 및 설치
-git clone --depth=1 https://github.com/okht/readme-craft /tmp/readme-craft
+git clone --depth=1 https://github.com/bycht/readme-craft /tmp/readme-craft
 test ! -e ~/.claude/skills/readme-craft || exit 1
 mkdir -p ~/.claude/skills
 cp -R /tmp/readme-craft/skills/readme-craft ~/.claude/skills/
@@ -295,6 +295,6 @@ Issues와 pull requests를 환영합니다.
 
 <br>
 
-MIT License · [okht](https://github.com/okht)가 유지 관리
+MIT License · [bycht](https://github.com/bycht)가 유지 관리
 
 </div>

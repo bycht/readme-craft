@@ -4,7 +4,7 @@
 
 ### *Make the README prove what the repository can actually do.*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](LICENSE) [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-7C3AED?logo=python&logoColor=white)](skills/readme-craft/scripts/validate_readme.py) [![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-65A30D)](https://agentskills.io) [![GitHub Markdown](https://img.shields.io/badge/Markdown-GitHub-2563EB?logo=github&logoColor=white)](#-validation) [![Stars](https://img.shields.io/github/stars/okht/readme-craft?style=social&cacheSeconds=300&v=1)](https://github.com/okht/readme-craft)
+[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](LICENSE) [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-7C3AED?logo=python&logoColor=white)](skills/readme-craft/scripts/validate_readme.py) [![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-65A30D)](https://agentskills.io) [![GitHub Markdown](https://img.shields.io/badge/Markdown-GitHub-2563EB?logo=github&logoColor=white)](#-validation) [![Stars](https://img.shields.io/github/stars/bycht/readme-craft?style=social&cacheSeconds=300&v=1)](https://github.com/bycht/readme-craft)
 
 [![Codex Skill](https://img.shields.io/badge/Codex-Skill-111111)](skills/readme-craft) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-D97757)](skills/readme-craft) [![Languages](https://img.shields.io/badge/Languages-8-0EA5E9)](#-multilingual-readmes) [![Privacy Scan](https://img.shields.io/badge/README%20paths-blocked-EF4444)](#-safety-and-boundaries)
 
@@ -55,7 +55,7 @@ The Skill keeps a short core workflow in `SKILL.md`. Detailed design and verific
 
 Give your Agent this line:
 
-> Install the `readme-craft` Skill from `https://github.com/okht/readme-craft/tree/main/skills/readme-craft`.
+> Install the `readme-craft` Skill from `https://github.com/bycht/readme-craft/tree/main/skills/readme-craft`.
 
 Start a new Agent turn after installation so the Skill index refreshes.
 
@@ -66,7 +66,7 @@ Start a new Agent turn after installation so the Skill index refreshes.
 
 ```powershell
 # Clone the public repository
-git clone --depth=1 https://github.com/okht/readme-craft "$env:TEMP\readme-craft"
+git clone --depth=1 https://github.com/bycht/readme-craft "$env:TEMP\readme-craft"
 
 # Copy only the installable Skill directory
 $source = Join-Path $env:TEMP 'readme-craft\skills\readme-craft'
@@ -95,7 +95,7 @@ Installed location:
 
 ```bash
 # Clone the public repository
-git clone --depth=1 https://github.com/okht/readme-craft /tmp/readme-craft
+git clone --depth=1 https://github.com/bycht/readme-craft /tmp/readme-craft
 
 # Copy only the installable Skill directory
 test ! -e ~/.agents/skills/readme-craft || exit 1
@@ -112,7 +112,7 @@ cp -R /tmp/readme-craft/skills/readme-craft ~/.agents/skills/
 
 ```bash
 # Clone and install the Skill for Claude Code
-git clone --depth=1 https://github.com/okht/readme-craft /tmp/readme-craft
+git clone --depth=1 https://github.com/bycht/readme-craft /tmp/readme-craft
 test ! -e ~/.claude/skills/readme-craft || exit 1
 mkdir -p ~/.claude/skills
 cp -R /tmp/readme-craft/skills/readme-craft ~/.claude/skills/
@@ -295,6 +295,6 @@ Issues and pull requests are welcome.
 
 <br>
 
-MIT License · Maintained by [okht](https://github.com/okht)
+MIT License · Maintained by [bycht](https://github.com/bycht)
 
 </div>

@@ -4,7 +4,7 @@
 
 ### *README で、リポジトリが実際にできることを証明する。*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE) [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-7C3AED?logo=python&logoColor=white)](../../skills/readme-craft/scripts/validate_readme.py) [![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-65A30D)](https://agentskills.io) [![GitHub Markdown](https://img.shields.io/badge/Markdown-GitHub-2563EB?logo=github&logoColor=white)](#-検証) [![Stars](https://img.shields.io/github/stars/okht/readme-craft?style=social&cacheSeconds=300&v=1)](https://github.com/okht/readme-craft)
+[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE) [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-7C3AED?logo=python&logoColor=white)](../../skills/readme-craft/scripts/validate_readme.py) [![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-65A30D)](https://agentskills.io) [![GitHub Markdown](https://img.shields.io/badge/Markdown-GitHub-2563EB?logo=github&logoColor=white)](#-検証) [![Stars](https://img.shields.io/github/stars/bycht/readme-craft?style=social&cacheSeconds=300&v=1)](https://github.com/bycht/readme-craft)
 
 [![Codex Skill](https://img.shields.io/badge/Codex-Skill-111111)](../../skills/readme-craft) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-D97757)](../../skills/readme-craft) [![Languages](https://img.shields.io/badge/Languages-8-0EA5E9)](#-多言語-readme) [![Privacy Scan](https://img.shields.io/badge/README%20paths-blocked-EF4444)](#-安全性と境界)
 
@@ -55,7 +55,7 @@ Skill の中核ワークフローは `SKILL.md` に簡潔にまとめられて�
 
 エージェントに次の一文を渡してください。
 
-> `https://github.com/okht/readme-craft/tree/main/skills/readme-craft` から `readme-craft` Skill をインストールしてください。
+> `https://github.com/bycht/readme-craft/tree/main/skills/readme-craft` から `readme-craft` Skill をインストールしてください。
 
 インストール後、Skill のインデックスを更新するためにエージェントの新しいターンを開始してください。
 
@@ -66,7 +66,7 @@ Skill の中核ワークフローは `SKILL.md` に簡潔にまとめられて�
 
 ```powershell
 # 公開リポジトリをクローン
-git clone --depth=1 https://github.com/okht/readme-craft "$env:TEMP\readme-craft"
+git clone --depth=1 https://github.com/bycht/readme-craft "$env:TEMP\readme-craft"
 
 # インストール可能な Skill ディレクトリだけをコピー
 $source = Join-Path $env:TEMP 'readme-craft\skills\readme-craft'
@@ -95,7 +95,7 @@ Copy-Item -LiteralPath $source -Destination $target -Recurse
 
 ```bash
 # 公開リポジトリをクローン
-git clone --depth=1 https://github.com/okht/readme-craft /tmp/readme-craft
+git clone --depth=1 https://github.com/bycht/readme-craft /tmp/readme-craft
 
 # インストール可能な Skill ディレクトリだけをコピー
 test ! -e ~/.agents/skills/readme-craft || exit 1
@@ -112,7 +112,7 @@ cp -R /tmp/readme-craft/skills/readme-craft ~/.agents/skills/
 
 ```bash
 # Skill をクローンして Claude Code にインストール
-git clone --depth=1 https://github.com/okht/readme-craft /tmp/readme-craft
+git clone --depth=1 https://github.com/bycht/readme-craft /tmp/readme-craft
 test ! -e ~/.claude/skills/readme-craft || exit 1
 mkdir -p ~/.claude/skills
 cp -R /tmp/readme-craft/skills/readme-craft ~/.claude/skills/
@@ -295,6 +295,6 @@ Issue とプルリクエストを歓迎します。
 
 <br>
 
-MIT License · メンテナー：[okht](https://github.com/okht)
+MIT License · メンテナー：[bycht](https://github.com/bycht)
 
 </div>
